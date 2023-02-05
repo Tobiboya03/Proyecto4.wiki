@@ -1,1 +1,1 @@
-Creado por: Tobias Boyanosky ||_ Derechos Reservados_
+Creado por: Tobias Boyanosky || _Derechos Reservados_
